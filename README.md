@@ -1,0 +1,2 @@
+# physMod
+modeling. coil optimisation
